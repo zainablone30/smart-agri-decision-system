@@ -1,0 +1,6 @@
+Decision Tree Accuracy : 0.7977
+KMeans Optimal k       : 3
+KMeans Silhouette      : 0.5344
+Linear Regression R2   : 0.7041
+Linear Regression RMSE : 49.67
+Linear Regression MAE  : 39.28
